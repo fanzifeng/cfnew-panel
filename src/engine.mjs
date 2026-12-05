@@ -345,7 +345,7 @@ function 获取出口地区中文名(项目783) {
   const 匹配 = 运营商.match(/^ProxyIP-(.+)$/i);
   if (匹配) return 地区中文名[匹配[1]] || 匹配[1];
   if (代理5配置) return '代理出站';
-  if (当前工作器地区 && !['CF', 'CUSTOM'].includes(当前工作器地区) && 仅走代理) {
+  if (当前工作器地区 && !['CF', 'CUSTOM'].includes(当前工作器地区)) {
     return 地区中文名[当前工作器地区] || 当前工作器地区;
   }
   return '自动';
